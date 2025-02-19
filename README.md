@@ -24,15 +24,15 @@ I'm a Moroccan **mobile app developer** building user-friendly, efficient, and s
 
 ### 📱 Featured Projects
 
-#### **[Project Name 1](https://github.com/your-repo-link)**  
-*A beautifully designed and highly functional app.*  
-- **Technologies Used:** Flutter, Firebase  
-- **Features:** User authentication, real-time updates, responsive design  
+#### **[CONTOURI FYDI](https://github.com/)**  
+*A innovative and highly functional app.*  
+- **Technologies Used:** Kotlin, Google Maps API  
+- **Features:** Taximeter, real-time updates, responsive design  
 
-#### **[Project Name 2](https://github.com/your-repo-link)**  
-*An innovative app that solves [specific problem].*  
-- **Technologies Used:** Kotlin, REST APIs  
-- **Features:** Seamless navigation, offline support  
+#### **[Y MOVIES](https://github.com/your-repo-link)**  
+*An beautifully app that shows movies info .*  
+- **Technologies Used:** Kotlin, REST APIs, MVVM, Retrofit, ROOM  
+- **Features:** movies info, top rated, popular ...  
 
 ---
 
@@ -45,7 +45,7 @@ I'm a Moroccan **mobile app developer** building user-friendly, efficient, and s
 
 ### 📫 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-linkedin-profile)    [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=About.me&logoColor=white)](https://yassir-jaaidi.vercel.app/)    [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-linkedin-profile)    [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=About.me&logoColor=white)](https://yassir-jaaidi.vercel.app/)    [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:yassirjaaidi.of@gmail.com)
 
 ---
 
